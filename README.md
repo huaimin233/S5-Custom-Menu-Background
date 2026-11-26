@@ -6,4 +6,4 @@
 <img width="320" height="241" alt="54f14df302f6aa5a246a20d765039e52_720" src="https://github.com/user-attachments/assets/57f9eb77-e96a-49cf-84b5-be332f700edc" />
 
 
-还有bug待修
+初步实现，还有bug待修
