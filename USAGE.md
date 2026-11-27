@@ -16,11 +16,7 @@
 python -m pip install -r .\requirements.txt
 ```
 
-5. **验证连接（只读）**：
 
-```powershell
-python .\menu_bg_cli.py status
-```
 
 > 随包附带的 `s5svc.py` 仅依赖 Python 标准库与 Windows 原生 WinUSB；如需指定外部 `s5svc.py`，可设置环境变量 `LUMIX_S5SVC`。每次仅运行一个服务模式会话，避免多窗口同时读写 USB。
 
