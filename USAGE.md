@@ -5,7 +5,7 @@
 1. **核对机型与固件**：确认机身为 **Panasonic DC-S5 一代（MC801），固件 2.9**。工具在写入前会逐项校验原厂指令字节，固件不匹配会自动拒绝执行。
 2. **进入临时 USB 服务模式**：
    - 关机后，同时按住 **回放键** 与 **AF/AE LOCK 键** 开机。
-   - 用 USB 数据线连接 Windows 电脑，确认出现设备 ID `04DA:2370`（组合键方法参考 [s5-unlocker](https://github.com/rileydeacon/s5-unlocker)）。
+   - 用 USB 数据线连接 Windows 电脑，确认出现设备 ID `04DA:2370`。
    - 让相机停在任意主菜单页（按 `MENU/SET` 进入菜单）。
 3. **绑定 WinUSB 驱动（仅首次需要）**：
    - 使用 [Zadig](https://zadig.akeo.ie/) 为 `04DA:2370` 绑定 **WinUSB** 驱动；若列表未显示设备，勾选 `Options → List All Devices`。
@@ -22,7 +22,7 @@ python -m pip install -r .\requirements.txt
 
 ---
 
-## 图形界面使用（推荐）
+## 图形界面使用
 
 双击 `启动菜单背景工具.bat` 或运行 `python .\menu_bg_gui.py`：
 
