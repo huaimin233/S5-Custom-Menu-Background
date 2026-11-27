@@ -3,6 +3,12 @@
 为 **Panasonic DC-S5 一代（MC801，固件 2.9）** 提供原厂 **OpenVG 硬件队列** 菜单背景自定义与未选中文字/图标独立调色工具，附带 Windows 图形化界面（GUI）与命令行工具（CLI）。
 
 所有改动仅驻留在机身易失 RAM，不写入闪存；使用「安全卸载」或拔电池彻底断电后即完全恢复原厂菜单。
+<img width="320" height="241" alt="68b6681d031779f359139ae21eb71ad9_720" src="https://github.com/user-attachments/assets/73b7eebf-0725-498c-b1a6-3ed160bc1c06" />
+<img width="320" height="241" alt="f12cfd73deaa8763174b94ba74ee15d4_720" src="https://github.com/user-attachments/assets/851c4b25-7760-4d7f-ae68-64fcfb29de90" />
+<img width="320" height="241" alt="642323982d2b344c42f2cd2cbccb749e_720" src="https://github.com/user-attachments/assets/a779bdb8-0b6e-4442-9363-884ded0be8c9" />
+
+
+
 
 ## 适用范围与已验证条件
 
