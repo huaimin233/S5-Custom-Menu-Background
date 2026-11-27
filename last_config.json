@@ -1,0 +1,23 @@
+{
+  "image": "C:/Users/35235/Downloads/939C1AF9085100E96C89579D678B4C8E.png",
+  "auto_trim": true,
+  "remove_white": false,
+  "keep_aspect": true,
+  "full_page": true,
+  "fill_tail": true,
+  "x": 171,
+  "y": 48,
+  "w": 674,
+  "h": 421,
+  "normal_alpha": 50.0,
+  "selected_alpha": 50.0,
+  "tex_size": 360,
+  "colors": 160,
+  "quality": 0,
+  "ui_colors": {
+    "cat_icon": "#646464",
+    "sub_icon": "#646464",
+    "title_text": "#DCDCDC",
+    "list_text": "#FFFFFF"
+  }
+}
