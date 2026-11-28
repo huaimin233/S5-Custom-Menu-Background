@@ -238,6 +238,7 @@ class MenuBgApp(tk.Tk):
         ttk.Label(top, textvariable=self.var_status, foreground="#0b57d0").pack(side="left", padx=(6, 12))
         self.btn_refresh = ttk.Button(top, text="刷新状态", command=self.on_refresh_status, width=10)
         self.btn_refresh.pack(side="right")
+        ttk.Label(top, text="注意：修改时相机需停留在菜单页面", foreground="#c2410c").pack(side="right", padx=(0, 12))
 
         body = ttk.Frame(main)
         body.pack(fill="both", expand=True)
